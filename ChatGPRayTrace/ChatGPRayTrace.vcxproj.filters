@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Header Files"><UniqueIdentifier>{1d7e16ec-0147-4687-9461-a04b236956e0}</UniqueIdentifier></Filter>
+    <Filter Include="Source Files"><UniqueIdentifier>{2a287608-465f-48a7-b2d9-a3799a8f2c17}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Camera.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="FrameBuffer.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="RayTracer.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="Scene.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="Vec3.h"><Filter>Header Files</Filter></ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Camera.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="FrameBuffer.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Main.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="RayTracer.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Scene.cpp"><Filter>Source Files</Filter></ClCompile>
+  </ItemGroup>
+</Project>
